@@ -1,8 +1,22 @@
 # WM65 Launcher
 
+> 本项目为个人使用方便，与 AI 协同制作。
+
 WM6.5 风格的 Android 桌面启动器，包名 `com.wm65.launcher`，在 Android 14/15 上运行（Pixel 6 实机）。
 
 当前版本：**v6.5p36（versionCode 98）**
+
+![封面](images/cover.png)
+
+## 截图
+
+| 开始菜单抽屉 | 抽屉第二页 | 主屏应用列表 | 时钟天气部件 |
+| --- | --- | --- | --- |
+| ![](images/drawer-1.jpg) | ![](images/drawer-2.jpg) | ![](images/home-apps-1.jpg) | ![](images/clock-weather.jpg) |
+
+| 主屏应用列表 · 第二页 | 启动器设置 | 内置便签 |
+| --- | --- | --- |
+| ![](images/home-apps-2.jpg) | ![](images/settings.jpg) | ![](images/notes.jpg) |
 
 ## 主要特性
 
@@ -55,6 +69,14 @@ apksigner verify WM65桌面.apk
 
 本工程使用自建 keystore 签名（`CN=WM65 Mod`），与原版 `CN=WM65 Launcher` 不同，因此安装新版本前需要先卸载旧版（会清空桌面设置与本地便签）。
 
+## 下载
+
+- 最新 APK（v6.5p36 / 98）：[GitHub Release 下载](https://github.com/nianniannao/wm65-launcher/releases/download/v6.5p36/WM6.5.apk)
+
+> 安装前请先卸载旧版；本地便签与桌面设置会一并清空。
+>
+> APK 与完整反编译源码（约 200 个 smali 文件、1.2MB）较难通过 GitHub 内容接口一次写入，如需全量源码入库请告知，可分批次推送。
+
 ## 版本历史
 
 | 版本 | code | 说明 |
@@ -93,9 +115,3 @@ apksigner verify WM65桌面.apk
 | 6.5p2 | 64 | 倾斜 P + 去 ✕ + 搜索并入标题栏 |
 | 6.5p | 63 | P 图标 + 抽屉搜索 + A-Z 排序 |
 | 6.5 | 62 | 原始版本 |
-
-## 下载
-
-- 最新 APK（v6.5p36 / 98）：https://aka.doubaocdn.com/s/pD94kgotUs
-
-> APK 与完整反编译源码（约 200 个 smali 文件、1.2MB）较难通过 GitHub 内容接口一次写入，如需全量源码入库请告知，可分批次推送。
